@@ -1,15 +1,8 @@
-<p align="center">
-  <img src="assets/repliki-icon.png" width="108" alt="Иконка Реплик">
-</p>
-<h1 align="center">Реплики</h1>
-<p align="center"><strong>Запись разговора → текст с именами и таймкодами.</strong></p>
-<p align="center">Нативное приложение для Mac. Распознавание на устройстве, без платного API.</p>
-<p align="center">
-  <a href="https://github.com/bell334/repliki-releases/releases/latest"><strong>↓ Скачать для macOS</strong></a> ·
-  <a href="CHANGELOG.md">Что нового</a> ·
-  <a href="PRIVACY.md">Конфиденциальность</a>
-</p>
-<p align="center"><code>macOS 14+</code> &nbsp; <code>Apple Silicon</code> &nbsp; <code>Русский и английский</code></p>
+# Реплики
+
+Локальная расшифровка аудио и видео с разделением по спикерам на Mac.
+
+**[Скачать для macOS](https://github.com/bell334/repliki-releases/releases/latest)**
 
 ![Реплики: библиотека записей, расшифровка с тремя спикерами и аудиоплеер](assets/repliki-demo.png)
 <p align="center"><sub>Интерфейс версии 1.3.1. Все названия, реплики и показатели хранения в примере вымышлены.</sub></p>
