@@ -1,0 +1,22 @@
+name: Сообщить об ошибке
+description: Воспроизводимая ошибка без личных данных
+title: "[Ошибка] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия Реплик / macOS / процессор
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Как воспроизвести
+      description: Напишите шаги, ожидаемый и фактический результат. Не прикладывайте личные записи, тексты, голоса, токены или ключи.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Конфиденциальность
+      options:
+        - label: Я не отправляю личные данные или секреты.
+          required: true
