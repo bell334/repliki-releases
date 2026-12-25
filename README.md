@@ -1,10 +1,8 @@
-# Реплики (Repliki) — расшифровка аудио и видео в текст на Mac
+# Реплики
 
-Приложение для локального распознавания русской речи и расшифровки записей встреч, интервью, подкастов, лекций и голосовых сообщений на Mac с Apple Silicon. Превращает аудио и видео в редактируемый текст с таймкодами; при необходимости разделяет реплики по спикерам (диаризация). После первичной установки моделей распознавание работает без интернета.
+Локальная расшифровка аудио и видео с разделением по спикерам на Mac.
 
 **[Скачать для macOS](https://github.com/bell334/repliki-releases/releases/latest)** · macOS 14+ · Apple Silicon
-
-Repliki is an offline Russian speech-to-text app for macOS (Apple Silicon), with optional speaker diarization, timestamped transcripts and SRT subtitle export. Audio and transcripts stay on your Mac.
 
 ![Реплики: библиотека записей, расшифровка с тремя спикерами и аудиоплеер](assets/repliki-demo-v1.8.3-active.png)
 <p align="center"><sub>Интерфейс версии 1.8.3. Названия записей, имена спикеров, расшифровка и звук в демонстрации вымышлены.</sub></p>
